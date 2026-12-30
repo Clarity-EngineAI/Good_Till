@@ -1,0 +1,37 @@
+{
+  "skills": {
+    "diagnosing-bugs": {
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "computedHash": "87c78ae966e591f9ceb177789cc5cc9de69277cd26679ffd36ca5300f430d513",
+      "installMode": "copy",
+      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "grill-me": {
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
+      "installMode": "copy",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "grilling": {
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "computedHash": "d5a97de4772ce8bd340be2870235fe94a0c97ec19cfb33f1d9459d59a9dbbd40",
+      "installMode": "copy",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "tdd": {
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "computedHash": "bffd3030bb0bf970d839dbff3e643492a45932d2a33e61edc8f193f4f69159a1",
+      "installMode": "copy",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
