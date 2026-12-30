@@ -7,11 +7,11 @@ One line per decision and why. Newest at the bottom of each section.
 - Email reminders only. SMS adds per-message cost and upkeep.
 - Free stack: Cloudflare Pages, Supabase, Resend, Stripe. No fixed monthly cost until there is revenue.
 - Landing page and waiting list before any app code. 20 sign-ups is the gate.
-- Claude Code is the only tool that writes code. One agent, one rule file.
+- 2026-12-31: Plan, execute, verify: Fable plans and reviews, Sonnet or Opus subagents write code. Trade-off: more tokens per task, but every change gets an independent review.
 - Good Till never reads an inbox or bank feed. The user's own AI assistant runs a prompt and the results are pasted in.
-- No extra context-compression tools on this repo to start. Handoff file instead. Revisit if /usage shows a problem.
+- No extra context-compression tools on this repo to start. `docs/STATUS.md` instead. Revisit if /usage shows a problem.
 - impeccable for design review, not taste-skill. One design voice, with a detector that runs on edits.
-- A subset of Matt Pocock's skills drives process: grill, spec, tickets, TDD, code review, handoff, retro, teach.
+- A subset of Matt Pocock's skills drives process: grill-me, grilling, tdd, diagnosing-bugs, copied into the repo and updated by hand.
 - 2026-12-30: Pricing is Free 5 items, Solo NZ$15, Crew NZ$39 (up to 15 staff), no GST as Clarity Engine is not GST registered, annual at 10 months. First 50 paying customers get $12 and $29 for 12 months. Trade-off: further from cheap overseas tools and free tiers; not yet tested on real buyers. Research: https://claude.ai/artifact/PSTBQ5NmfZN535RMgYPGb7
 
 ## Proposed, Brad to confirm

@@ -3,8 +3,8 @@
 Expiry and renewal tracker for small NZ businesses. Owner: Brad (Clarity Engine), learning as he builds.
 
 ## Read first
-- `docs/handoff.md` for current state and the next task.
-- Only the section of `docs/spec.md` for the phase in hand.
+- `CLAUDE.md` and `docs/STATUS.md` first.
+- Then only the section of `docs/spec.md` that the plan names.
 
 ## Stack
 - Astro site, React for the signed-in app screens, TypeScript throughout.
@@ -30,11 +30,17 @@ Fill these in during Phase 0, command only, no prose.
 - Store times in UTC. Display and schedule in Pacific/Auckland.
 - Add a dependency only when asked, and say why it is needed.
 
+## Workflow
+- Plan: the thread model (Fable) writes a short plan with acceptance criteria in `docs/STATUS.md`. It does not write bulk code. Read nothing more until the plan names the files that matter; find code with `rg`.
+- Execute: a subagent works to that plan only. Sonnet for routine, well-specified work; Opus for hard logic, debugging and architecture-sensitive changes.
+- Verify: Fable reviews the diff and runs the checks before anything is called done.
+- Ship: a branch, never `main`. One PR per task. Hooks (format, lint, typecheck, tests) must pass; never `--no-verify`.
+- Done means: acceptance criteria checked in the PR; typecheck, lint, tests and build pass with output shown; UI screenshots at mobile and desktop widths; `docs/STATUS.md` updated.
+- Lasting decisions go in `docs/decisions.md`, one dated line each with the trade-off.
+
 ## Working with Brad
-- Plan before writing code. Wait for a yes.
 - Explain each change as short bullets: what, how, why, and how it connects to other files.
 - If a request is not the best choice, say so plainly and offer the better one with its trade-off.
-- At the end of a task: run the checks, update `docs/handoff.md`, add any decision to `docs/decisions.md`, commit.
 
 ## Gotchas
 - Resend free plan: 100 emails a day. Digests are staggered across weekdays for this reason.

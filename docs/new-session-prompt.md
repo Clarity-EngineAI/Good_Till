@@ -8,9 +8,9 @@ I'm Brad. I'm building a small subscription product called Good Till and I'm lea
 
 **Step 1. Read, in this order**
 1. `good-till-summary-and-strategy.docx`
-2. `starter-kit/docs/decisions.md`
-3. `starter-kit/docs/spec.md`
-4. `starter-kit/CLAUDE.md`, then the rest of `starter-kit/docs/`
+2. `docs/decisions.md`
+3. `docs/spec.md`
+4. `CLAUDE.md`, then the rest of `docs/`
 5. `good-till-build-strategy.docx` and `good-till-product-concept.docx` for detail only where needed
 
 **Step 2. Tell me what you found**
@@ -19,7 +19,7 @@ In short bullets: anything that conflicts between files, anything marked unverif
 **Step 3. Close the open decisions**
 Take the Proposed and Open items in `decisions.md` and ask me about them one at a time, with options and your recommendation and its trade-off. Stop when they are all settled or parked. Update `decisions.md` as we go.
 
-**Step 4. Write `starter-kit/docs/action-plan.md`**
+**Step 4. Write `docs/action-plan.md`**
 - Ordered tasks, each small enough for one session.
 - For each task: goal, the files it touches, the check that proves it is done, which skill or command to use, and what I must do by hand (accounts, DNS, keys, approvals).
 - Grouped by phase, with the gates from the spec. Nothing in Phase 2 starts before the waiting list gate.
@@ -28,7 +28,7 @@ Take the Proposed and Open items in `decisions.md` and ask me about them one at 
 - A separate short list: risks, with the earliest task that would expose each one.
 
 **Step 5. Check the plan**
-Have a fresh reviewer compare the action plan against `spec.md` and report gaps. Fix them. Then update `handoff.md` so the next task is the first item in the plan.
+Have a fresh reviewer compare the action plan against `spec.md` and report gaps. Fix them. Then update `docs/STATUS.md` so the next task is the first item in the plan.
 
 **How to work with me**
 - Follow Anthropic's Claude Code best practices: specs in files, one task per session, a check Claude can run for every task, hooks for rules with no exceptions, a fresh reviewer.
